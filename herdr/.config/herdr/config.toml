@@ -26,5 +26,5 @@ command = "chmarax.herdr-nvim.pick-file"
 description = "open file from agent output"
 
 [theme]
-name = "rose-pine-dawn"
+name = "rose-pine-moon"
 auto_switch = false
