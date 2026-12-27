@@ -24,3 +24,6 @@ vim.keymap.set("n", "<leader>wh", "<C-w>h", { desc = "Window left" })
 vim.keymap.set("n", "<leader>wj", "<C-w>j", { desc = "Window down" })
 vim.keymap.set("n", "<leader>wk", "<C-w>k", { desc = "Window up" })
 vim.keymap.set("n", "<leader>wl", "<C-w>l", { desc = "Window right" })
+vim.keymap.set("n", "<leader>wq", "<C-w>q", { desc = "Close window" })
+
+vim.keymap.set("n", "<leader>gq", "<cmd>cclose<CR>", { desc = "Close quickfix/references window", silent = true })
